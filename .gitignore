@@ -1,0 +1,4 @@
+# Ignore IDE settings and build output
+.idea/
+dist/
+node_modules
